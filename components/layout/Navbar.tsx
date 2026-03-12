@@ -19,7 +19,7 @@ export default function Navbar() {
   const [open, setOpen] = useState(false);
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 bg-background border-b border-primary">
-      <div className="max-w-[1500px] mx-auto px-4 md:px-6 flex items-center justify-between h-[72px] md:h-[140px]">
+      <div className="max-w-[1500px] mx-auto px-4 md:px-6 flex items-center justify-between h-16 md:h-[72px]">
         <Link href="/" className="font-header text-backgroundDark text-xl font-normal tracking-tight">
           Chimères
         </Link>
