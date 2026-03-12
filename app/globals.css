@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-background: #FFFFFF;
+  --color-background-dark: #1D231C;
+  --color-paragraph2: #273026;
+  --color-accent1: #4E6D0B;
+  --color-accent2: #D2FD9C;
+  --color-divider: #E9E9E9;
+}
+
+body {
+  font-family: var(--font-body), system-ui, sans-serif;
+  background: var(--color-background);
+  color: #000000;
+}
+
+@keyframes mediaCarousel {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
